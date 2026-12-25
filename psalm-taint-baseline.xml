@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files psalm-version="7.51.1">
+  <file src="src/DataSource/Interpreter/XmlFileInterpreter.php">
+    <TaintedXpath>
+      <code><![CDATA[$this->xpath]]></code>
+      <code><![CDATA[$this->xpath]]></code>
+    </TaintedXpath>
+  </file>
+  <file src="src/DataSource/Loader/HttpLoader.php">
+    <TaintedFile>
+      <code><![CDATA[copy($fullUrl, $this->importFilePath)]]></code>
+    </TaintedFile>
+    <TaintedSSRF>
+      <code><![CDATA[copy($fullUrl, $this->importFilePath)]]></code>
+    </TaintedSSRF>
+  </file>
+  <file src="src/DataSource/Loader/SqlLoader.php">
+    <TaintedSql>
+      <code><![CDATA[$this->where]]></code>
+    </TaintedSql>
+  </file>
+  <file src="src/Mapping/DataTarget/Classificationstore.php">
+    <TaintedCallable>
+      <code><![CDATA[$getter]]></code>
+    </TaintedCallable>
+  </file>
+  <file src="src/Mapping/DataTarget/ClassificationstoreBatch.php">
+    <TaintedCallable>
+      <code><![CDATA[$getter]]></code>
+    </TaintedCallable>
+  </file>
+  <file src="src/Mapping/DataTarget/Direct.php">
+    <TaintedCallable>
+      <code><![CDATA[$brickClassName]]></code>
+      <code><![CDATA[$brickContainerGetter]]></code>
+      <code><![CDATA[$brickGetter]]></code>
+      <code><![CDATA[$brickSetter]]></code>
+      <code><![CDATA[$getter]]></code>
+      <code><![CDATA[$setter]]></code>
+    </TaintedCallable>
+  </file>
+  <file src="src/Mapping/DataTarget/ManyToManyRelation.php">
+    <TaintedCallable>
+      <code><![CDATA[$getter]]></code>
+      <code><![CDATA[$setter]]></code>
+    </TaintedCallable>
+  </file>
+  <file src="src/Resolver/Load/AttributeStrategy.php">
+    <TaintedSql>
+      <code><![CDATA[$sql]]></code>
+    </TaintedSql>
+  </file>
+  <file src="src/Resolver/Load/IdStrategy.php">
+    <TaintedSql>
+      <code><![CDATA[$sql]]></code>
+    </TaintedSql>
+  </file>
+  <file src="src/Resolver/Load/PathStrategy.php">
+    <TaintedSql>
+      <code><![CDATA[$sql]]></code>
+    </TaintedSql>
+  </file>
+  <file src="src/Tool/DataObjectLoader.php">
+    <TaintedCallable>
+      <code><![CDATA[$getter]]></code>
+      <code><![CDATA[$getter]]></code>
+      <code><![CDATA[$getter]]></code>
+    </TaintedCallable>
+  </file>
+</files>
