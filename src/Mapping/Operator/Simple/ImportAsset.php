@@ -105,8 +105,9 @@ class ImportAsset extends AbstractOperator
                     ],
                 ];
                 $context = stream_context_create($options);
+                $isRemoteUrl = preg_match('#^(https?|ftps?)://#i', $fileUrl) === 1;
 
-                if ($assetData = @file_get_contents($fileUrl, false, $context)) {
+                if ($isRemoteUrl && $assetData = @file_get_contents($fileUrl, false, $context)) {
                     if ($asset === null) {
                         $parent = Asset\Service::createFolderByPath($this->parentFolderPath);
                         $filename = $this->getSafeFilename($this->parentFolderPath, $filename);

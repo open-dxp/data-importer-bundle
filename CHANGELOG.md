@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.2
+- [BUGFIX] Import Asset operator only accepts HTTP and FTP URLs
+
 ## 1.1.1
 - [SECURITY] [OPENDXP-SA-2026-018] Every action of the import configuration checks the data hub permission. A preview with a configuration from the request needs the update permission for the stored configuration
 - [CHORE] Check dependencies, code and commits for security issues

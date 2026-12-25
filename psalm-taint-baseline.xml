@@ -45,6 +45,14 @@
       <code><![CDATA[$setter]]></code>
     </TaintedCallable>
   </file>
+  <file src="src/Mapping/Operator/Simple/ImportAsset.php">
+    <TaintedFile>
+      <code><![CDATA[file_get_contents($fileUrl, false, $context)]]></code>
+    </TaintedFile>
+    <TaintedSSRF>
+      <code><![CDATA[file_get_contents($fileUrl, false, $context)]]></code>
+    </TaintedSSRF>
+  </file>
   <file src="src/Resolver/Load/AttributeStrategy.php">
     <TaintedSql>
       <code><![CDATA[$sql]]></code>
